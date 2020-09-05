@@ -17,60 +17,6 @@ Most of the plot items can be toggled through this drop down menu or the tool ba
 Selecting application preferences is a general non data specific screen
 ![alt text](https://github.com/ljramones/trips/blob/develop/assets/1.5ApplicationPreferencesDialog.png "Main Screen")
 
-### Loading a Data set into the Database
-
-Select the Data Manager
-![alt text](https://github.com/ljramones/trips/blob/develop/assets/2SelectDataManager.png "Select Data Manager")
-
-The Data Manager
-![alt text](https://github.com/ljramones/trips/blob/develop/assets/3DataManager.png "Data Manager")
-
-Add A Dataset
-![alt text](https://github.com/ljramones/trips/blob/develop/assets/4AddDataSet.png "Add a dataset")
-
-Fill out description, select format and chose file
-![alt text](https://github.com/ljramones/trips/blob/develop/assets/5FillOutSelectFormat.png "Choose set")
-
-Select File
-![alt text](https://github.com/ljramones/trips/blob/develop/assets/6SelectFile_Mac.png "Select File")
-
-Dataset in Data Manager
-![alt text](https://github.com/ljramones/trips/blob/develop/assets/7AfterLoaded.png "File loaded")
-
-Selecting a Data set context
-![alt text](https://github.com/ljramones/trips/blob/develop/assets/8.5SelectDataSetContext.png "Set dataset context")
-
-Dataset in side panel
-![alt text](https://github.com/ljramones/trips/blob/develop/assets/8DataSetInSidePanel.png "After loaded")
-
-Functions from Dataset side panel
-![alt text](https://github.com/ljramones/trips/blob/develop/assets/8.6DatasetPanelFunctions.png "Functions from Dataset")
-
-
-### Plotting and Displaying data
-
-Plotting menu
-![alt text](https://github.com/ljramones/trips/blob/develop/assets/9PlotStars.png "Plot Menu")
-
-If there was no dataset selected as current context then you will be asked for one
-![alt text](https://github.com/ljramones/trips/blob/develop/assets/10SelectDataSetToPlot.png "Selection")
-
-Notification of plot
-![alt text](https://github.com/ljramones/trips/blob/develop/assets/11PlotNotification.png "Notification")
-
-Plot of data selected
-![alt text](https://github.com/ljramones/trips/blob/develop/assets/11.5PlotNotification.png "Plot View")
-
-Zooming in and out on a plot
-![alt text](https://github.com/ljramones/trips/blob/develop/assets/12ZoomInOnPlot.png "Plot zoom")
-
-Mouse selection of a star
-![alt text](https://github.com/ljramones/trips/blob/develop/assets/13MouseHoverSelect.png "Mouse selection")
-
-Stellar Properties
-Selecting a star in the list view or form the menu above by selecting properties which show all the properties of that star
-![alt text](https://github.com/ljramones/trips/blob/develop/assets/14StellarProperties.png "Properties")
-
 ### Querying Stars
 Generating a Query on a data set
 ![alt text](https://github.com/ljramones/trips/blob/develop/assets/15QueryDialog.png "Query")
