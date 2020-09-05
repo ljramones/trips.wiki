@@ -8,9 +8,9 @@ We hope you enjoy it!
 Places to go: 
 * [User Documentation](https://github.com/ljramones/trips/wiki/User-Manual)
 * Developer Documentation
-** [Data Model](https://github.com/ljramones/trips/wiki/Data-Model)
-** Requesting permission 
-** Work Flow 
+    * [Data Model](https://github.com/ljramones/trips/wiki/Data-Model)
+    * Requesting permission 
+    * Work Flow 
 * [Observations about releases not in formal issues in the issue tracker. ](https://github.com/ljramones/trips/wiki/Issues-Folder)
 
 
