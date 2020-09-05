@@ -1,3 +1,12 @@
+## What Trips will do and how to do it.
+
+## Getting started:
+
+### Import a Dataset and Plot some Stars
+### Change preferences like colors, etc. 
+### Querying a dataset to select some stars 
+### Viewing stars in a table and editing star information 
+
 Main Screen: 
 ![alt text](https://github.com/ljramones/trips/blob/develop/assets/1MainScreenStart.png "Main Screen")
 
