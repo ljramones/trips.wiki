@@ -22,7 +22,7 @@
 | rs_cdeg       | Double   | Right ascension in decimal degrees | 
 | parallax      | Double   | Parallax in milli-arc-seconds |
 | distance      | Double   | Distance from Sol in LY |
-| radialVelocigy | Double  | Radial velocity from Sol in km/year | 
+| radialVelocity | Double  | Radial velocity from Sol in km/year | 
 | spectralClass | String * | Should start with one of OBAFGKMLTY.  Some sources put lower case letter in front. We want to strip those. Entrys like G3v are acceptable, dM1.5 for a red dwarf are not. Some catalogs may provide only the character * to indicate it's a star, nothing more known. |
 | orthoSpectralClass | String | One character field, the "main" spectral class. Must be one of OBAFGKMLTY. |
 | temperature   | Double   | Surface temperature of star in Kelvin |
@@ -30,9 +30,9 @@
 | bprp          | Double   | Gaia magnitude in the bprp band - crudely "red" |
 | bpg           | Double   | Gaia magnitude in the bpg band - crudely "blue" | 
 | grp           | Double   | Gaia magnitude in the grp band - crudely "green" |
-| redColor      | Double   | ? | 
-| greenColor    | Double   | ? | 
-| blueColor     | Double   | ? | 
+| redColor      | Double   | red portion of the star color  | 
+| greenColor    | Double   | green portion of the star color  | 
+| blueColor     | Double   | blue portion of the star color  | 
 | luminosity    | Double   | Visual Luminosity in watts/meter^2 |
 | magu          | Double   | Magnitude in the astronomic "U" band |
 | magb          | Double   | Magnitude in the astronomic "B" band |
