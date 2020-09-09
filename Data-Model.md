@@ -9,10 +9,10 @@
 | notes | String | freeform notes field |
 | source | String | Catalog or other source for this object |
 | catalogIdList | String | List of alternate ID's for object from multiple catalogs |
-| - | - | Cartesion position in LY. Heliocentric (Sol at 0,0,0), Epoch J2000.0 |
+|  |  | **Cartesion position in LY. Heliocentric (Sol at 0,0,0), Epoch J2000.0** |
 | x | Double * | X position, X axis is a line from Sol to the galactic center at that J Date |
-| y | Double * | Y position, y axis is perpendicular, through the sun, and oriented so that the X and Y axis define the plane of the earth’s orbit |
-| z | Double * | Z position,Z axis is through Sol at right angles to the XY plane |
+| y | Double * | Y position, Y axis is perpendicular, through sol, and oriented so that the X and Y axis define the plane of the earth’s orbit |
+| z | Double * | Z position, Z axis is through Sol at right angles to the XY plane |
 | radius | Double | Radius of the stellar object in Sol diameters |
 | ra | Double | Right ascension in HHMMSSS | 
 | pmra | Double | Proper Motion in RA direction in milli-arcseconds per year | 
@@ -39,7 +39,7 @@
 | magv | Double | Magnitude in the astronomic "V" band |
 | magr | Double | Magnitude in the astronomic "R" band |
 | magi | Double | Magnitude in the astronomic "I" band |
-| - | - | The following fields are to support fiction writing or gaming and are not part of real world astrographic data. |
+|  |  | **The following fields are to support fiction writing or gaming and are not part of real world astrographic data**. |
 | other | Boolean | arbitrary yes/no for whatever user wants "other" to mean | 
 | anomaly | Boolean | arbitrary yes/no for whatever user wants "anomaly" to mean | 
 | polity | String | Polity this system belongs to. Defined by user |
