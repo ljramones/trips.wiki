@@ -52,7 +52,7 @@
 | milSpaceType | String | Type of spaceborn military -- defined by user |
 | milPlanType | String | Type of planet born military -- defined by user |
 
-**Note:** Not all objects have all entries.  Entries with a * in the type column are required for the program to work.  Anything else can be null. 
+**Note:** Not all objects have entries in every field.  Fields with a * in the type column are required for the program to work.  Anything else can be null. 
 
 
 
