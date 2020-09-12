@@ -1,5 +1,6 @@
 ## What Trips will do and how to do it.
 
+* [Installation](https://github.com/ljramones/trips/wiki/Installation)
 * [Import a Dataset and Plot some Stars](https://github.com/ljramones/trips/wiki/Datasets)
     * You have to do this first...
 * [The Plot Menu](https://github.com/ljramones/trips/wiki/The-Plot-menu)
