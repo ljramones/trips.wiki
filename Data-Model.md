@@ -23,8 +23,8 @@
 | parallax      | Double   | Parallax in milli-arc-seconds |
 | distance      | Double   | Distance from Sol in LY |
 | radialVelocity | Double  | Radial velocity from Sol in km/year | 
-| spectralClass | String * | Should start with one of OBAFGKMLTY.  Some sources put lower case letter in front. We want to strip those. Entrys like G3v are acceptable, dM1.5 for a red dwarf are not. Some catalogs may provide only the character * to indicate it's a star, nothing more known. |
-| orthoSpectralClass | String | One character field, the "main" spectral class. Must be one of OBAFGKMLTY. |
+| spectralClass | String * | Should start with one of OBAFGKMLTY*.  Some sources put lower case letter in front. We want to strip those. Entrys like G3v are acceptable, dM1.5 for a red dwarf are not. Some catalogs may provide only the character * to indicate it's a star, nothing more known. |
+| orthoSpectralClass | String | One character field, the "main" spectral class. Must be one of OBAFGKMLTY*. |
 | temperature   | Double   | Surface temperature of star in Kelvin |
 | realStar      | Boolean* | Is this a real star? or is it fictional? | 
 | bprp          | Double   | Gaia magnitude in the bprp band - crudely "red" |
