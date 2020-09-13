@@ -15,6 +15,7 @@
 | x             | Double*  | X position, X axis is a line from Sol to the galactic center at that J Date |
 | y             | Double*  | Y position, Y axis is perpendicular, through sol, and oriented so that the X and Y axis define the plane of the earth’s orbit |
 | z             | Double*  | Z position, Z axis is through Sol at right angles to the XY plane |
+| radius        | Double   | Radius of the stellar object in Sol diameters |
 | ra            | Double   | Right ascension in HHMMSSS | 
 | pmra          | Double   | Proper Motion in RA direction in milli-arcseconds per year | 
 | declination   | Double   | Declination in DDMMSS | 
@@ -66,7 +67,6 @@ The following fields were dropped in the version shown.
 
 | version | name | Type | Description | Reason | 
 | ------- | ---- | ---- | ----------- | ------ |
-| 0.53 | radius        | Double   | Radius of the stellar object in Sol diameters | Was just used for display radius, now looked up via table at display time. |
 | 0.53 | redColor      | Double   | red portion of the star color  | Was used for display, not looked up at display time. |
 | 0.53 | greenColor    | Double   | green portion of the star color  | Was used for display, not looked up at display time. | 
 | 0.53 | blueColor     | Double   | blue portion of the star color  |  Was used for display, not looked up at display time. |
