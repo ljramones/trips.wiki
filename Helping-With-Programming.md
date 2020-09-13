@@ -1,6 +1,6 @@
 ## Contributing
 
-TRIPS is written in Java 14. If you don't have a Java programming environment installed, and/or if you've never written code in Java, it might be better for you to assist with creating and updating documentation.  
+TRIPS is written in Java 14. If you don't have a Java programming environment installed, and/or if you've never written code in Java, it might be better for you to assist with [creating and updating documentation](https://github.com/ljramones/trips/wiki/Documentation-Process).  
 
 ### Resources used by the program
 * Trips uses the H2 database internally, http://h2database.com/html/main.html H2 is a SQL database entirely written in Java
