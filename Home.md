@@ -6,7 +6,9 @@ Trips was inspired by the CHVIEW program originally developed by fans of C. J. C
 We hope you enjoy it! 
 
 Places to go: 
+
 * [User Documentation](https://github.com/ljramones/trips/wiki/User-Manual)
+* [Downloadable Datasets](https://github.com/ljramones/trips/wiki/Get-Datasets)
 * Developer Documentation
     * [Data Model](https://github.com/ljramones/trips/wiki/Data-Model)
     * [Release History](https://github.com/ljramones/trips/wiki/Release-Information)
