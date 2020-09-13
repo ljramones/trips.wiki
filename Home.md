@@ -11,7 +11,7 @@ Places to go:
     * [Data Model](https://github.com/ljramones/trips/wiki/Data-Model)
     * [Release History](https://github.com/ljramones/trips/wiki/Release-Information)
     * Helping with getting Trips done. 
-        * Testing, Reporting Bugs, discussing future improvements
+        * [Testing, Reporting Bugs, discussing future improvements](https://github.com/ljramones/trips/wiki/Reporting-Problems}
         * [Helping with documentation](https://github.com/ljramones/trips/wiki/Documentation-Process)
         * [Helping with Programming](https://github.com/ljramones/trips/wiki/Helping-With-Programming)
     * Work Flow 
