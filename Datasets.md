@@ -4,6 +4,8 @@ Trips data management starts with the idea of datasets. The program can store ma
 
 But FIRST you have to load SOME data into the system to edit.  The program comes with several datasets to load. Some of them are derived from old CHVIEW data, and if you have your own old CHVIEW datasets, you can load them into TRIPS.  Others are new, custom curated datasets derived from the latest astrographic data from the ESA's Gaia mission and other sources.  Here's how you load one: 
 
+Some datasets are included in the program's download in the "files" folder. Other datasets can be found and downloaded from the [available datsets](https://github.com/ljramones/trips/wiki/Get-Datasets)
+
 ### Loading a Data set into the Database
 
 Select the Data Manager
