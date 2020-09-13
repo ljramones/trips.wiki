@@ -28,3 +28,4 @@ This release dealt with the following issues:
 27. Mouse wheel zoom #27: https://github.com/ljramones/trips/issues/27
 28. ability to DRAG plot view in addition to rotate. #20: https://github.com/ljramones/trips/issues/20
 29. lost plot creation as I do it. #62:  https://github.com/ljramones/trips/issues/62
+30. toggling labels does nothing #40 :  https://github.com/ljramones/trips/issues/40
