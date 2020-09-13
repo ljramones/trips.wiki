@@ -27,3 +27,4 @@ This release dealt with the following issues:
 26. CTRL+Right Mouse drags the display. #30: https://github.com/ljramones/trips/issues/30
 27. Mouse wheel zoom #27: https://github.com/ljramones/trips/issues/27
 28. ability to DRAG plot view in addition to rotate. #20: https://github.com/ljramones/trips/issues/20
+29. lost plot creation as I do it. #62:  https://github.com/ljramones/trips/issues/62
