@@ -13,7 +13,7 @@ Places to go:
     * Helping with getting Trips done. 
         * Testing, Reporting Bugs, discussing future improvements
         * [Helping with documentation](https://github.com/ljramones/trips/wiki/Documentation-Process)
-        * Helping with Programming 
+        * [Helping with Programming](https://github.com/ljramones/trips/wiki/Helping-With-Programming)
     * Work Flow 
     * Road map for future versions 
 * [Observations about releases not in formal issues in the issue tracker. ](https://github.com/ljramones/trips/wiki/Issues-Folder)
