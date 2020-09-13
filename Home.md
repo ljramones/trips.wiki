@@ -12,6 +12,7 @@ Places to go:
     * [Release History](https://github.com/ljramones/trips/wiki/Release-Information)
     * Helping with getting Trips done. 
     * Work Flow 
+    * Road map for future versions 
 * [Observations about releases not in formal issues in the issue tracker. ](https://github.com/ljramones/trips/wiki/Issues-Folder)
 
 
