@@ -18,7 +18,6 @@ Places to go:
         * [Helping with Programming](https://github.com/ljramones/trips/wiki/Helping-With-Programming)
     * Work Flow 
     * Road map for future versions 
-* [Observations about releases not in formal issues in the issue tracker. ](https://github.com/ljramones/trips/wiki/Issues-Folder)
 
 
 
