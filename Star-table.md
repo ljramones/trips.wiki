@@ -1,13 +1,13 @@
 # Star Data Table
 ### The following table describes the available fields in the primary database holding stellar objects. It is possible that at some future date there may be other tables available to hold user-defined data, but that is NOT guaranteed, nor is there an expected data for availability. 
 
-#### This model is correct as of version 0.54 
+#### This model is correct as of version 0.53
 
 | Name          | Type     | Description |
 | ------------- | -------- | ----------------------------------------------------------|
 | ID            | UUID *   | Unique id of object |
-| dataSetName   | String * | Text name of object guaranteed to be unique |
-| displayName   | String * | name to use for display |
+| dataSetName   | String * | Text name of this dataset. Field relates to dataSetName in the [Dataset table](https://github.com/ljramones/trips/wiki/Dataset-table). |
+| displayName   | String * | name to use for display. Should be unique. |
 | notes         | String   | freeform notes field |
 | source        | String   | Catalog or other source for this object |
 | catalogIdList | String   | List of alternate ID's for object from multiple catalogs |
