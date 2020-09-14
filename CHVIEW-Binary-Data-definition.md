@@ -4,7 +4,8 @@ This document notes differences between the theoretical format and actual data f
 
 As the internal format of ChView is object based, the data file is comprised of serialised objects. Each fundamental data type has its own representation on disk.
 
-* Integers: are saved as 2 byte bitfields.
+* Integers: are saved as 2 byte bitfields plus 00 (NUL) 
+* Booleans are stored as integers... 0 or 1 and so require three bytes.
 * Longs: are saved as 4 byte bitfields.
 * Strings: are saved a a 1 byte length determinator followed by that many bytes of data. This does not include the null terminator. 
     * If the string is longer than 254 then characters then the length byte contains FF with the two bytes following containing the actual length.
@@ -19,12 +20,12 @@ This area stores overall information for the data file.
 
 | Field | Type | Description |
 | ----- | ---- | ----------- |
-| version number | long | This is supposed to be the CHV version and should always be #00000101 |
-| Grid |int |Display grid or not 1 or 0 |
-| GridSize |double |Granularity of grid |
-| Link |int |Display Links or not |
-| LinkNumbers |int |Display Link Numbers or not |
-| LinkSize1 |double |Size of each link gradation | 
+| version number | long | This is supposed to be the CHV version and should always be #00000101 stored as 01 01 00 00 |
+| Grid |int |Display grid or not 1 or 0 so 01 00  or   00 00 |
+| GridSize |double |Granularity of grid BUT floats are stored as strings, so it's one-byte for the string length, then the ascii characters of the grid granularity  Example:  01 35 for 5 LY |
+| Link |int |Display Links or not Two byte int so 00 01 00 or 00 00  |
+| LinkNumbers |int |Display Link Numbers or not -- another boolean int 01 00 or 00 00 |
+| LinkSize1 |double |Size of each link gradation. Ascii float. Number of char, ascii value, example 02 31 30 is "10" | 
 | LinkSize2 |double |Size of each link gradation | 
 | LinkSize3 |double |Size of each link gradation | 
 | LinkSize4 |double |Size of each link gradation | 
