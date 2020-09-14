@@ -29,3 +29,4 @@ This release dealt with the following issues:
 28. ability to DRAG plot view in addition to rotate. #20: https://github.com/ljramones/trips/issues/20
 29. lost plot creation as I do it. #62:  https://github.com/ljramones/trips/issues/62
 30. toggling labels does nothing #40 :  https://github.com/ljramones/trips/issues/40
+31. slider seems to be broken #74:  https://github.com/ljramones/trips/issues/74
