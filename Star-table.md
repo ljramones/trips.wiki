@@ -1,4 +1,4 @@
-# Star Data tavle
+# Star Data Table
 ### The following table describes the available fields in the primary database holding stellar objects. It is possible that at some future date there may be other tables available to hold user-defined data, but that is NOT guaranteed, nor is there an expected data for availability. 
 
 #### This model is correct as of version 0.54 
