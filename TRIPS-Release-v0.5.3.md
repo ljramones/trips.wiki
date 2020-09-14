@@ -30,3 +30,4 @@ This release dealt with the following issues:
 29. lost plot creation as I do it. #62:  https://github.com/ljramones/trips/issues/62
 30. toggling labels does nothing #40 :  https://github.com/ljramones/trips/issues/40
 31. slider seems to be broken #74:  https://github.com/ljramones/trips/issues/74
+32. Distance report drop down shows the toString for the dataset descriptor #75:  https://github.com/ljramones/trips/issues/75
