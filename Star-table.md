@@ -63,13 +63,6 @@
 
 **Note:** Not all objects have entries in every field.  Fields with a * in the type column are required for the program to work.  Anything else can be null. 
 
-The following fields were dropped in the version shown.
-
-| version | name | Type | Description | Reason | 
-| ------- | ---- | ---- | ----------- | ------ |
-| 0.53 | redColor      | Double   | red portion of the star color  | Was used for display, not looked up at display time. |
-| 0.53 | greenColor    | Double   | green portion of the star color  | Was used for display, not looked up at display time. | 
-| 0.53 | blueColor     | Double   | blue portion of the star color  |  Was used for display, not looked up at display time. |
 
 
 
