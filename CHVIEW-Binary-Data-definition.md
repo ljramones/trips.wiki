@@ -4,7 +4,7 @@ This document notes differences between the theoretical format and actual data f
 
 As the internal format of ChView is object based, the data file is comprised of serialised objects. Each fundamental data type has its own representation on disk.
 
-* Integers: are saved as 2 byte bitfields plus 00 (NUL) 
+* Integers: are saved as 2 byte bitfields 
 * Booleans are stored as integers... 0 or 1 and so require three bytes.
 * Longs: are saved as 4 byte bitfields.
 * Strings: are saved a a 1 byte length determinator followed by that many bytes of data. This does not include the null terminator. 
