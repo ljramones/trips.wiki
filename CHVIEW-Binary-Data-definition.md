@@ -46,7 +46,7 @@ This area stores overall information for the data file.
 | Field | Type | Description |
 | ----- | ---- | ----------- |
 | version number | long | This is supposed to be the CHV version and should always be #00000101 stored as 01 01 00 00 |
-| Grid |int |Display grid or not 1 or 0 so 01 00  or   00 00 |
+| Grid |int |Display grid or not boolean 1 or 0 so 01 00  or   00 00 |
 | GridSize |double |Granularity of grid BUT floats are stored as strings, so it's one-byte for the string length, then the ascii characters of the grid granularity  Example:  01 35 for 5 LY |
 | Link |int |Display Links or not Boolean saved as a two byte int so 00 01 00 or 00 00  |
 | LinkNumbers |int |Display Link Numbers or not -- another boolean int 01 00 or 00 00 |
