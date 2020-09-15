@@ -7,10 +7,10 @@ As the internal format of ChView is object based, the data file is comprised of 
 * Integers: are saved as 2 byte bitfields small value first
 * Booleans are stored as integers... 0 or 1 and so require two bytes.
 * Longs: are saved as 4 byte bitfields small value first
-* Strings: are saved a a 1 byte length determinator followed by that many bytes of data. there are some issues tho. 
+* Strings: are saved a a 1 byte length determinator followed by that many bytes of data. There are some issues tho. 
     * Sometimes, a string with have a length expressed as TWO characters. Generall, since most strings are less than 254 characters, you can just test for 00 in the byte after the length, and if it's 00 then assume the actual string itself proceeds on from there.  
     * **Sometimes** however, the string length is in fact stored in just one byte, so if the following byte ISN'T 00, you just move to the next byte to get the start of the string. 
-    * **BUT** if the string is longer than 254 then characters then the length byte contains FF with the two bytes following containing the actual length, then the string starts.  
+    * **BUT** if the string is longer than 254 characters then the length byte contains FF with the two bytes following containing the actual length, then the string starts.  
     * Unless it's Tuesday.  :-)
 * Floats: are unusual. They are stored as string representations.
     * This is done because most of the floating point numbers Jo wanted to store are nice small numbers, frequently integers even if they're floats. Jo believed it was more efficient to store them as strings than 8-byte floating point values. Of course, he could have stored them as 4 byte, 32 bit floats. Between the length byte and three or four characters of value, Jo saved about 4 bytes per float net. But you have to remember that CHVIEW was written back with a 10 meg hard disk was big and many people used dual-floppy systems. 
@@ -107,28 +107,30 @@ This area stores overall information for the data file.
 | LinkF |logfont |Link Number font 
 | NameF |logfont |StarName font
 | UNameF |logfont |Unused font
+| ???? | long | 4 bytes for something. Who knows what? |
+| NumStars | long | 4 bytes, number of stars in the file. |
 
 
 #### Star Data:
 
-First is a long containing the number of star objects that follow. Each object consists of the following: 
+Many star objects follow, one after another. Each object consists of the following: 
 
 | Field | Type | Description |
 | ----- | ---- | ----------- |
-| cjcName |string |Proper Name of Place
+| cjcName  |string |Proper Name of Place
 | starName |string |Official name of star
 | dToEarth |double |Distance to earth
-| Spectra |string |Spectra
-| Mass |double |Collapsed mass
+| Spectra  |string |Spectra
+| Mass     |double |Collapsed mass
 | ActualMass |double |Uncollapsed mass
-| ords[0] |double |Galactic coordinates
-| ords[1] |double |
-| ords[2] |double |
+| ords[0]  |double |Galactic coordinates
+| ords[1]  |double |
+| ords[2]  |double |
 | Constellation |string |Constellation
-| Comment |string |Comment
+| Comment  |string |Comment-- Notes
 | Selected |int |Selected or not
-| index |int |Index in file
-| Group |int |Group of star
+| index    |int |Index in file
+| Group    |int |Group of star, Colony, Station, Military, Explored. If a box is checked that bit in the int is turned on, so Colony = 1, station = 2, Military = 4, Explored = 8.  If multiples are checked, just add the values. When we import into TRIPS, we leave those fields alone and instead we will use the value to populate the Polity field.  Colony checked = Arat Kur  Station checked =  Hkh’Rkh  Military checked = Ktor Explored checked = one of  Terran, Slaasriithi, Dornaani  |
 
 
 
