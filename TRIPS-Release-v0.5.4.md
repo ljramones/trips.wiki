@@ -7,4 +7,4 @@ Includes fixes for the following:
 6. add the capability manage and display Polities #84:  https://github.com/ljramones/trips/issues/84
 7. star not loading for Q stellar class #83 :  https://github.com/ljramones/trips/issues/83
 8. for add dataset, make notes optional rather than required #82: https://github.com/ljramones/trips/issues/82
-
+9. routing issue reported by GH Metz #80:  https://github.com/ljramones/trips/issues/80
