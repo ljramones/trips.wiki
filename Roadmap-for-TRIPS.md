@@ -5,7 +5,12 @@ At he moment TRIPS is in a pre-release and alpha test phase where we trial ideas
 * [release details](https://github.com/ljramones/trips/wiki/TRIPS-Release-v0.5.3)
 * key goals are stabilizing performance and fixing bugs, some features
 
-# Release v0.5.4 - in progress
+# Release v0.5.4 - release staging
 * located here
 * [release details](https://github.com/ljramones/trips/wiki/TRIPS-Release-v0.5.4)
 * key goals are to address alpha testers finding and other things
+
+# Release v0.5.5 - in progress
+* located here
+* [release details](https://github.com/ljramones/trips/wiki/TRIPS-Release-v0.5.5)
+* key goals are TBD
