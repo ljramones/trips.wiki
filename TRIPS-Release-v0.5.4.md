@@ -25,6 +25,7 @@ Includes fixes for the following:
 24. Transit Manager #85 :  https://github.com/ljramones/trips/issues/85
 25. add the capability manage and display Polities #84: https://github.com/ljramones/trips/issues/84
 26. star not loading for Q stellar class #83  https://github.com/ljramones/trips/issues/83
+27. Problem importing CHVIEW data #76 :  https://github.com/ljramones/trips/issues/76
 
 
 
