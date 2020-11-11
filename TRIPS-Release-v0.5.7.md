@@ -14,3 +14,4 @@ mostly to fix some small bugs and the various label issues
 * Star label loses focus as one gets closer to the star #24
 * Star label expands far too much as point of view gets closer a star #23
 * Star labels on grid view...orientation #2
+* fix the route permanence functionality #140
