@@ -6,4 +6,5 @@
 * update project dependenices #142
 * Leaving CMD requires atypical manipulation of its window vis a vis other windows #129
 * Change distance search to use a shell band #115
+* Program looks like it has hung when it has not #128
 * Out of memory issue finding transits. #113
