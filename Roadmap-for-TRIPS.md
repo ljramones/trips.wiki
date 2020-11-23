@@ -20,17 +20,17 @@ At he moment TRIPS is in a pre-release and alpha test phase where we trial ideas
 * [release details](https://github.com/ljramones/trips/wiki/TRIPS-Release-v0.5.6)
 * key goals are fix bugs
 
-# Release v0.5.7 - releases
+# Release v0.5.7 - released
 * located here
 * [release details](https://github.com/ljramones/trips/wiki/TRIPS-Release-v0.5.7)
 * key goals are fix bugs, labels
 
-# Release v0.5.8 - in testing
+# Release v0.5.8 - released
 * located here
 * [release details](https://github.com/ljramones/trips/wiki/TRIPS-Release-v0.5.8)
 * key goals are fix bugs, added typeahead etc.
 
-# Release v0.5.9 - planning
+# Release v0.5.9 - in progress
 * located here
 * [release details](https://github.com/ljramones/trips/wiki/TRIPS-Release-v0.5.9)
 * key goals are TBD
