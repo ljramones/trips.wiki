@@ -4,7 +4,7 @@ TRIPS is written in Java 15. If you don't have a Java programming environment in
 
 ### Resources used by the program
 * Trips uses the H2 database internally, http://h2database.com/html/main.html H2 is a SQL database entirely written in Java
-* TRIPS uses Spring Boot 2.3.3 as the overall framework: https://spring.io/projects/spring-boot
+* TRIPS uses Spring Boot 2.4.2 as the overall framework: https://spring.io/projects/spring-boot
 * TRIPS uses JavaFX 14 as the graphical front end: https://gluonhq.com/products/javafx/
 
 The required resources are included in the repository if you clone it. 
