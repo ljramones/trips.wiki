@@ -1,6 +1,7 @@
 ## Contributing
 
 TRIPS is written in Java 15. If you don't have a Java programming environment installed, and/or if you've never written code in Java, it might be better for you to assist with [creating and updating documentation](https://github.com/ljramones/trips/wiki/Documentation-Process).  
+
 If you want to write java code for this project, please reach out to me at ljramones at protonmail.com. Participation is welcome and I follow an informal scrum process. We work in 1 week sprints and I try to do 12 issues a sprint. All this is done in my spare time. More hands are better.
 
 ### Resources used by the program
