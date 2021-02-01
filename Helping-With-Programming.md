@@ -4,6 +4,8 @@ TRIPS is written in Java 15. If you don't have a Java programming environment in
 
 If you want to write java code for this project, please reach out to me at ljramones at protonmail.com. Participation is welcome and I follow an informal scrum process. We work in 1 week sprints and I try to do 12 issues a sprint. All this is done in my spare time. We follow a gitflow branching strategy.
 
+I, personally, am not a UI guy and my experience with JavaFX is entirely through the development of this application. What I am good at is the stuff behind the UI. If you are an experienced JavaFX person, I would be keen for the help, so long as its not a rewrite the whole thing. :)
+
 More hands are better.
 
 The pace of development is quite fast and we've dealt with 200 issues in the last 6 months since the project has arrived on GitHub.
