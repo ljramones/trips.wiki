@@ -18,6 +18,6 @@ Specific Details on the following environments can be found:
 
     From now on, when there's a new release, you'll find it in the release page and can just replace the trips.jar. 
 
-4. Now you can run the program. If you're on windows, run the runme.bat file that's right next to the trips.jar.  If you're on a mac run the runme.sh file. A command window will open, a lot of text will flow past, and another window will open with TRIPS in it.  
+4. Now you can run the program. If you're on windows, run the runme.bat file that's right next to the trips.jar.  If you're on a mac run the runme.command file. A command window will open, a lot of text will flow past, and another window will open with TRIPS in it.  
 
 And, we're done! 
